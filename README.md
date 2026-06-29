@@ -28,18 +28,7 @@ preserve the evidence, and move only defensible observations into prospective mo
 
 ## Conceptual architecture
 
-```mermaid
-flowchart LR
-    A[Regulatory Filings] --> D[Ingestion and Normalization]
-    B[News] --> D
-    C[Market Data] --> D
-    D --> E[Event and Feature Layer]
-    E --> F[Matched-Control Research]
-    E --> G[Prospective Monitor]
-    F --> H[Hypothesis and Model Review]
-    G --> I[Decision-Support Alerts]
-    G --> J[Prospective OOS Log]
-```
+![Conceptual architecture](docs/architecture.svg)
 
 The diagram shows research responsibilities only. It does not disclose screening thresholds,
 trigger definitions, model parameters, polling schedules, or production topology.
