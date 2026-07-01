@@ -45,11 +45,22 @@ trigger definitions, model parameters, polling schedules, or production topology
 - **Operational safeguards** — halted-name handling, bounded alerting, scheduled rescreening, and
   structured logs support unattended monitoring without automated execution.
 
+## Prospective intraday learning
+
+Minute-bar sources retain only a short history, so trajectories are collected *prospectively*:
+each monitored event registers its instrument for minute-bar capture, and a parsing stage turns
+the trajectories into **capturability features** — how much of a move remains for a
+realistically-delayed entry, how early momentum relates to the day's shape, and which event and
+instrument profiles historically produced *tradeable* (gradual) moves rather than untradeable
+instant spikes. The accumulated profile feeds back into alerts as a qualitative setup grade, and
+an automated end-of-day AI brief summarizes each session's observations against the accumulated
+statistics. Definitions, thresholds, and scoring parameters remain confidential.
+
 ## Status and limitations
 
 The evidence is concentrated in the first half of 2026 and therefore reflects a limited market
-regime. Prospective out-of-sample collection is scheduled to begin in July 2026. Alerts provide
-historical context for human review; they are not buy or sell signals.
+regime. Prospective out-of-sample collection began in July 2026. Alerts provide historical
+context for human review; they are not buy or sell signals.
 
 ## Scope and confidentiality
 
